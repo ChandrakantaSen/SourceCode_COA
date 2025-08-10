@@ -1,0 +1,6 @@
+The term pipeline refers to a technique of decomposing a sequential process into sub - operation, 
+with each sub-operation being executed in a dedicated segment that operates concurrently with all 
+other segments.
+
+The structure of pipeline in an computer organisation, can be represented simply by including an 
+input register for each segment followed by a combinational circuit.
